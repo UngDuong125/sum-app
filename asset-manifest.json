@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sum-app/static/css/main.fe933c72.css",
+    "main.js": "/sum-app/static/js/main.f4b34f9d.js",
+    "static/js/453.f10fcd19.chunk.js": "/sum-app/static/js/453.f10fcd19.chunk.js",
+    "index.html": "/sum-app/index.html",
+    "main.fe933c72.css.map": "/sum-app/static/css/main.fe933c72.css.map",
+    "main.f4b34f9d.js.map": "/sum-app/static/js/main.f4b34f9d.js.map",
+    "453.f10fcd19.chunk.js.map": "/sum-app/static/js/453.f10fcd19.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.fe933c72.css",
+    "static/js/main.f4b34f9d.js"
+  ]
+}
